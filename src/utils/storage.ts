@@ -1,5 +1,5 @@
 import { Event, Comment, AppState } from '../types';
-const API_URL = 'https://api.nikitv86.beget.tech';
+const API_URL = 'http://api.call-sheet.onreza.app';
 
 const headers = {
     'Content-Type': 'application/json'
