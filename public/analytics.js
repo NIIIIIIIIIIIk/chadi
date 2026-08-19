@@ -1,4 +1,4 @@
-var API_URL = 'https://api.nikitv86.beget.tech';
+const API_URL = 'http://api.call-sheet.onreza.app';
 (function() {
     if (window.location.pathname.includes('admin') || window.location.pathname.includes('p4n3l')) return;
     var p = 'page=' + encodeURIComponent(window.location.pathname) +
